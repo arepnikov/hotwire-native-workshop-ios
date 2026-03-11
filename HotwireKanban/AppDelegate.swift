@@ -10,6 +10,13 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             .file(Bundle.main.url(forResource: "path-configuration", withExtension: "json")!)
         ])
 
+        // Set configuration options
+        #if DEBUG
+        Hotwire.config.debugLoggingEnabled = true
+        #endif
+
+        Hotwire.config.applicationUserAgentPrefix = "Kanban Boards;"
+
         return true
     }
 
