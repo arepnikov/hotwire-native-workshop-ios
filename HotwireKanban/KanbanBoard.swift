@@ -2,7 +2,7 @@ import Foundation
 
 enum KanbanBoard {
     // Update this to choose which demo is run
-    static let current: Environment = .remote
+    static let current: Environment = .local
 
     enum Environment {
         case remote
