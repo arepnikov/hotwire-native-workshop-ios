@@ -12,6 +12,16 @@
     },
     {
       "patterns": [
+        "/boards$"
+      ],
+      "properties": {
+        "context": "default",
+        "presentation": "replace",
+        "pull_to_refresh_enabled": true
+      }
+    },
+    {
+      "patterns": [
         "/boards/new$"
       ],
       "properties": {
