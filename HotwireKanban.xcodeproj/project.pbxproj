@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9EAF14D72F61FA8D0019B857 /* HotwireNative in Frameworks */ = {isa = PBXBuildFile; productRef = 9EAF14D62F61FA8D0019B857 /* HotwireNative */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9EAF14B82F61F8D20019B857 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +69,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9EAF14D72F61FA8D0019B857 /* HotwireNative in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +130,7 @@
 			);
 			name = HotwireKanban;
 			packageProductDependencies = (
+				9EAF14D62F61FA8D0019B857 /* HotwireNative */,
 			);
 			productName = HotwireKanban;
 			productReference = 9EAF14A12F61F8D00019B857 /* HotwireKanban.app */;
@@ -208,6 +214,9 @@
 			);
 			mainGroup = 9EAF14982F61F8D00019B857;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9EAF14D52F61FA8D0019B857 /* XCRemoteSwiftPackageReference "hotwire-native-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9EAF14A22F61F8D00019B857 /* Products */;
 			projectDirPath = "";
@@ -591,6 +600,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9EAF14D52F61FA8D0019B857 /* XCRemoteSwiftPackageReference "hotwire-native-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hotwired/hotwire-native-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9EAF14D62F61FA8D0019B857 /* HotwireNative */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9EAF14D52F61FA8D0019B857 /* XCRemoteSwiftPackageReference "hotwire-native-ios" */;
+			productName = HotwireNative;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9EAF14992F61F8D00019B857 /* Project object */;
 }
