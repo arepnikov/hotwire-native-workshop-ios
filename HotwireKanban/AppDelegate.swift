@@ -7,7 +7,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
 
         Hotwire.loadPathConfiguration(from: [
-            .file(Bundle.main.url(forResource: "path-configuration", withExtension: "json")!)
+            .file(Bundle.main.url(forResource: "path-configuration", withExtension: "json")!),
+            .server(URL(string: "\(KanbanBoard.current.url)/configurations/ios_v1.json")!)
         ])
 
         // Set configuration options
