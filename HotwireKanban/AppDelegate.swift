@@ -18,6 +18,11 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
         Hotwire.config.applicationUserAgentPrefix = "Kanban Boards;"
 
+        // Register bridge components
+        Hotwire.registerBridgeComponents([
+            ButtonComponent.self
+        ])
+
         return true
     }
 
